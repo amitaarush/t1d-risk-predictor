@@ -1,5 +1,7 @@
 # T1D Risk Predictor
 
+[![CI](https://github.com/amitaarush/t1d-risk-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/amitaarush/t1d-risk-predictor/actions/workflows/ci.yml)
+
 An interpretable, privacy-preserving web app that estimates an individual's **future risk of developing Type 1 Diabetes (T1D)** from genetic and clinical inputs — and explains, factor by factor, why.
 
 > ## ⚠️ Not for clinical use
